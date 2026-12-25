@@ -2,7 +2,7 @@
 
 A curated awesome-list of decentralized static websites hosted on Nostr using [NIP-5A](https://nips.nostr.com/5A) (`nsite`).
 
-This list starts blank and grows through community pull requests. The canonical repo lives on Nostr via [NIP-34](https://nips.nostr.com/34), with mirrors on Gitea and GitHub. If you built an nsite or know a great one, send a patch or open a PR and add it below!
+This list starts blank and grows through community pull requests. The canonical repo lives on Nostr via [NIP-34](https://nips.nostr.com/34) ([browse on GitWorkshop](https://gitworkshop.dev/npub1lqulkec5tx98yv7snk759tuzejtcr5865468fuvyrtuskhynpyush5qaf3/git.scuba323.com/theres-an-nsite-for-that)), with mirrors on Gitea and GitHub. If you built an nsite or know a great one, send a patch or open a PR and add it below!
 
 ## Contents
 

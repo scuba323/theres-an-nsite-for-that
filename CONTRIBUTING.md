@@ -10,7 +10,13 @@ This repository is maintained primarily on Nostr via [NIP-34](https://nips.nostr
 
 Send a patch or pull request event using [`nak git`](https://github.com/fiatjaf/nak) or [`ngit`](https://github.com/DanConwayDev/ngit-cli):
 
-1. Clone the repository and create a branch for your addition.
+1. Clone the repository and create a branch for your addition:
+
+   ```bash
+   git clone nostr://npub1lqulkec5tx98yv7snk759tuzejtcr5865468fuvyrtuskhynpyush5qaf3/git.scuba323.com/theres-an-nsite-for-that
+   ```
+
+   Or browse it on [GitWorkshop](https://gitworkshop.dev/npub1lqulkec5tx98yv7snk759tuzejtcr5865468fuvyrtuskhynpyush5qaf3/git.scuba323.com/theres-an-nsite-for-that).
 2. Add your entry to the matching category in `README.md` in **alphabetical order** by site name.
 3. Commit your change and submit it with `ngit send` or `nak git patch` (one site per PR is preferred).
 

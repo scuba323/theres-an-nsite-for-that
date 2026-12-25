@@ -1,9 +1,8 @@
 identifier: theres-an-nsite-for-that
 maintainers:
 - npub1lqulkec5tx98yv7snk759tuzejtcr5865468fuvyrtuskhynpyush5qaf3
-- npub1agyp009nwnge5uyx7wgy0tvrd62m42lpazclnzspjctqkn7kmnrqddeady
 relays:
-- wss://relay.scuba323.com
 - wss://git.scuba323.com
 - wss://relay.ngit.dev
+- wss://relay.scuba323.com
 - wss://relay.vanderwarker.family

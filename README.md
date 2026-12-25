@@ -1,0 +1,58 @@
+# There's an nsite for That
+
+A curated awesome-list of decentralized static websites hosted on Nostr using [NIP-5A](https://nips.nostr.com/5A) (`nsite`).
+
+This list starts blank and grows through community pull requests. The canonical repo lives on Nostr via [NIP-34](https://nips.nostr.com/34), with mirrors on Gitea and GitHub. If you built an nsite or know a great one, send a patch or open a PR and add it below!
+
+## Contents
+
+- [Apps & Tools](#apps--tools)
+- [Blogs & Writing](#blogs--writing)
+- [Community & Directories](#community--directories)
+- [Documentation & Guides](#documentation--guides)
+- [Games & Interactive](#games--interactive)
+- [Media & Art](#media--art)
+- [Personal Sites](#personal-sites)
+- [Resources](#resources)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Apps & Tools
+
+<!-- Add entries in alphabetical order. See CONTRIBUTING.md for the format. -->
+
+## Blogs & Writing
+
+<!-- Add entries in alphabetical order. See CONTRIBUTING.md for the format. -->
+
+## Community & Directories
+
+<!-- Add entries in alphabetical order. See CONTRIBUTING.md for the format. -->
+
+## Documentation & Guides
+
+<!-- Add entries in alphabetical order. See CONTRIBUTING.md for the format. -->
+
+## Games & Interactive
+
+<!-- Add entries in alphabetical order. See CONTRIBUTING.md for the format. -->
+
+## Media & Art
+
+<!-- Add entries in alphabetical order. See CONTRIBUTING.md for the format. -->
+
+## Personal Sites
+
+<!-- Add entries in alphabetical order. See CONTRIBUTING.md for the format. -->
+
+## Resources
+
+- [NIP-5A Specification](https://nips.nostr.com/5A) - Decentralized static websites over Nostr and Blossom.
+
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+## License
+
+To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work under [CC0 1.0 Universal](LICENSE).

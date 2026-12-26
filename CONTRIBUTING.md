@@ -22,7 +22,7 @@ Send a patch or pull request event using [`nak git`](https://github.com/fiatjaf/
 
 ### Option 2: Gitea or GitHub Mirror
 
-1. Fork a mirror repository and create a branch for your addition.
+1. Fork either the [Gitea](https://git.vanderwarker.family/stephen/theres-an-nsite-for-that) or [GitHub](https://github.com/scuba323/theres-an-nsite-for-that) mirror and create a branch for your addition.
 2. Add your entry to the matching category in `README.md` in **alphabetical order** by site name.
 3. Open a pull request (one site per PR is preferred).
 

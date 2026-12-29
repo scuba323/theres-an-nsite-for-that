@@ -36,6 +36,7 @@ This list starts blank and grows through community pull requests. The canonical 
 ## Games & Interactive
 
 <!-- Add entries in alphabetical order. See CONTRIBUTING.md for the format. -->
+- [Dogfight '44](https://npub15cupas5lvxmxznggp6pfp0mpkud0zm72v25w8yy7h89tha3fu9zs63qlf0.nsite.lol/) - WWII air combat browser game with AI duels and multiplayer arenas for 2–6 pilots. (by `npub15cupas5lvxmxznggp6pfp0mpkud0zm72v25w8yy7h89tha3fu9zs63qlf0`)
 
 ## Media & Art
 
